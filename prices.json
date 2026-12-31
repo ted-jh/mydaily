@@ -1,189 +1,189 @@
 {
-  "_updated": "2026-12-30 10:45",
+  "_updated": "2026-12-31 10:29",
   "161510": {
     "name": "PLUS 고배당주",
-    "price": 21900,
-    "date": "20261229",
+    "price": 21805,
+    "date": "20261230",
     "market": "ETF"
   },
   "174900": {
     "name": "앱클론",
-    "price": 25100,
-    "date": "20261229",
+    "price": 26850,
+    "date": "20261230",
     "market": "KOSDAQ"
   },
   "360750": {
     "name": "TIGER 미국S&P500",
-    "price": 24525,
-    "date": "20261229",
+    "price": 24510,
+    "date": "20261230",
     "market": "ETF"
   },
   "367380": {
     "name": "ACE 미국나스닥100",
-    "price": 28330,
-    "date": "20261229",
+    "price": 28290,
+    "date": "20261230",
     "market": "ETF"
   },
   "379800": {
     "name": "KODEX 미국S&P500",
-    "price": 22225,
-    "date": "20261229",
+    "price": 22220,
+    "date": "20261230",
     "market": "ETF"
   },
   "379810": {
     "name": "KODEX 미국나스닥100",
-    "price": 24645,
-    "date": "20261229",
+    "price": 24590,
+    "date": "20261230",
     "market": "ETF"
   },
   "396500": {
     "name": "TIGER 반도체TOP10",
-    "price": 25210,
-    "date": "20261229",
+    "price": 24685,
+    "date": "20261230",
     "market": "ETF"
   },
   "411060": {
     "name": "ACE KRX금현물",
-    "price": 21645,
-    "date": "20261229",
+    "price": 21350,
+    "date": "20261230",
     "market": "ETF"
   },
   "438080": {
     "name": "ACE 미국S&P500미국채혼합50액티브",
-    "price": 13120,
-    "date": "20261229",
+    "price": 13140,
+    "date": "20261230",
     "market": "ETF"
   },
   "438100": {
     "name": "ACE 미국나스닥100미국채혼합50액티브",
-    "price": 14070,
-    "date": "20261229",
+    "price": 14080,
+    "date": "20261230",
     "market": "ETF"
   },
   "441640": {
     "name": "KODEX 미국배당커버드콜액티브",
-    "price": 11385,
-    "date": "20261229",
+    "price": 11400,
+    "date": "20261230",
     "market": "ETF"
   },
   "455850": {
     "name": "SOL AI반도체소부장",
-    "price": 18090,
-    "date": "20261229",
+    "price": 18030,
+    "date": "20261230",
     "market": "ETF"
   },
   "456610": {
     "name": "TIGER 미국달러SOFR금리액티브(합성)",
-    "price": 58465,
-    "date": "20261229",
+    "price": 58575,
+    "date": "20261230",
     "market": "ETF"
   },
   "491010": {
     "name": "TIGER 글로벌AI전력인프라액티브",
-    "price": 18635,
-    "date": "20261229",
+    "price": 18490,
+    "date": "20261230",
     "market": "ETF"
   },
   "494310": {
     "name": "KODEX 반도체레버리지",
-    "price": 30165,
-    "date": "20261229",
+    "price": 29715,
+    "date": "20261230",
     "market": "ETF"
   },
   "005930": {
     "name": "삼성전자",
-    "price": 181100,
-    "date": "20261229",
+    "price": 176100,
+    "date": "20261230",
     "market": "KOSPI"
   },
   "000660": {
     "name": "SK하이닉스",
-    "price": 1157000,
-    "date": "20261229",
+    "price": 1124000,
+    "date": "20261230",
     "market": "KOSPI"
   },
   "0193W0": {
     "name": "KODEX 삼성전자단일종목레버리지",
-    "price": 5210,
-    "date": "20261229",
+    "price": 4950,
+    "date": "20261230",
     "market": "ETF"
   },
   "0193T0": {
     "name": "KODEX SK하이닉스단일종목레버리지",
-    "price": 3870,
-    "date": "20261229",
+    "price": 3655,
+    "date": "20261230",
     "market": "ETF"
   },
   "0177R0": {
     "name": "TIGER 반도체TOP10커버드콜액티브",
-    "price": 7305,
-    "date": "20261229",
+    "price": 7160,
+    "date": "20261230",
     "market": "ETF"
   },
   "069500": {
     "name": "KODEX 200",
-    "price": 81115,
-    "date": "20261229",
+    "price": 79720,
+    "date": "20261230",
     "market": "ETF"
   },
   "0091P0": {
     "name": "TIGER 코리아원자력",
-    "price": 12385,
-    "date": "20261229",
+    "price": 12285,
+    "date": "20261230",
     "market": "ETF"
   },
   "0177N0": {
     "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-    "price": 12015,
-    "date": "20261229",
+    "price": 11945,
+    "date": "20261230",
     "market": "ETF"
   },
   "0183J0": {
     "name": "TIGER 미국우주테크",
-    "price": 5820,
-    "date": "20261229",
+    "price": 5795,
+    "date": "20261230",
     "market": "ETF"
   },
   "0173Y0": {
     "name": "KODEX 미국AI광통신네트워크",
-    "price": 7790,
-    "date": "20261229",
+    "price": 7735,
+    "date": "20261230",
     "market": "ETF"
   },
   "0144L0": {
     "name": "KODEX 미국성장커버드콜액티브",
     "price": 8530,
-    "date": "20261229",
+    "date": "20261230",
     "market": "ETF"
   },
   "0111P0": {
     "name": "1Q 미국나스닥100미국채혼합50액티브",
-    "price": 10075,
-    "date": "20261229",
+    "price": 10095,
+    "date": "20261230",
     "market": "ETF"
   },
   "005250": {
     "name": "녹십자홀딩스",
-    "price": 10460,
-    "date": "20261229",
+    "price": 10700,
+    "date": "20261230",
     "market": "KOSPI"
   },
   "0052S0": {
     "name": "1Q 미국S&P500미국채혼합50액티브",
-    "price": 10925,
-    "date": "20261229",
+    "price": 10945,
+    "date": "20261230",
     "market": "ETF"
   },
   "0219E0": {
     "name": "KODEX 200커버드콜액티브",
-    "price": 5715,
-    "date": "20261229",
+    "price": 5650,
+    "date": "20261230",
     "market": "ETF"
   },
   "017670": {
     "name": "SK텔레콤",
     "price": 74500,
-    "date": "20261229",
+    "date": "20261230",
     "market": "KOSPI"
   }
 }
